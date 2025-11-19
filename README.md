@@ -8,7 +8,6 @@ Modern React frontend built with Next.js 16, TypeScript, and Tailwind CSS for th
 - **TypeScript** for type safety
 - **Tailwind CSS 4** for styling
 - **Radix UI** components for accessible UI primitives
-- **Dark mode** support
 - **Responsive design** for mobile and desktop
 - **JWT authentication** with token management
 - **Real-time updates** and notifications
